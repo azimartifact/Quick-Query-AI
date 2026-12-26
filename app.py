@@ -427,7 +427,7 @@ if ss.get("view_query") is not None:
         show_past_query(idx)
 
 st.markdown('<div class="qq-hero"><h1>QuickQuery AI</h1>'
-            '<p>Hybrid PDF-to-SQL & Document Intelligence Engine</p></div>'
+            '<p>Hybrid Text-to-SQL & Document Intelligence Engine</p></div>'
             f'<span class="qq-pill">🧠 {model_label}</span><span class="qq-pill">🗄️ {db_type}</span>'
             f'<span class="qq-pill">📄 {len(docs)} PDF(s)</span>', unsafe_allow_html=True)
 
